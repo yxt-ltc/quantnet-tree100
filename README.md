@@ -6,7 +6,7 @@
 
 [简体中文 ↓](#zh-cn)
 
-This is a research archive of the **original frozen Tree100 model** used for live trading. It shares the weights and rules of a strategy that was profitable for a period. It does not provide order placement, trading authorization, or live deployment. The project has ended, and I do not recommend deploying new capital with these weights or rules.
+This is a research archive of the **original frozen Tree100 model** used for live trading. It does not provide order placement, trading authorization, or live deployment. The project has ended, and I do not recommend deploying new capital with these weights or rules.
 
 ## Model, universe, and ranking
 
@@ -57,7 +57,7 @@ After the shutdown policy triggered, I disabled live trading and moved to **shad
 
 [English ↑](#en)
 
-这是一份研究存档。曾用于实盘的**原冻结 Tree100 版本**。仅公开曾一段时间具有收益能力的模型权重与交易策略,不提供下单、交易授权或实盘部署功能。本项目已结束，不建议把这些权重及规则用于新资金。
+这是一份研究存档。曾用于实盘的**原冻结 Tree100 版本**。不提供下单、交易授权或实盘部署功能。本项目已结束，不建议把这些权重及规则用于新资金。
 
 ## 模型、币池与排序
 
