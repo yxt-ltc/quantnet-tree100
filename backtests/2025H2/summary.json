@@ -1,0 +1,27 @@
+{
+  "period": "2025H2",
+  "start_utc": "2025-07-01T00:00:00+00:00",
+  "end_utc": "2026-01-01T00:00:00+00:00",
+  "initial_equity_usdt": 100,
+  "ending_equity_usdt": 222.89601978064454,
+  "net_return_pct": 122.89601978064452,
+  "max_minute_drawdown_pct": -49.44764625888806,
+  "daily_annualized_sharpe": 2.1022718585561497,
+  "fee_and_slippage_model": {
+    "all_in_bps_per_side": 7.5,
+    "roundtrip_bps": 15
+  },
+  "simulated_execution_cost_usdt": 49.204184040663726,
+  "simulated_funding_cost_usdt": 36.50758644222141,
+  "ranking_missing_utc": [],
+  "artifact_sha256": {
+    "minute_nav.parquet": "9c43a97245d0b20c1b058fc0793fab0ae99cd5c5fe324b9915aa52902f8ea26c",
+    "fills.parquet": "08b71dabf52525720ad7f6c096b8ed0dd389c0332c1ba66f6e2cc297537d1134",
+    "reviews.parquet": "5f82611b33548514961de1e50610c53a5444fd599a7411ebaa598338b386c544",
+    "first10_checks.parquet": "53b8f27692a5b91ee30702e0c8572309fe56a157a8515bc78f085af69b92553e",
+    "funding_receipts.parquet": "126461a38e64354cd39fd531e343346b55775e221770240426e8def0eb93b7e5",
+    "leverage_events.parquet": "a039b4e0994d3740397ddde3f5550b1bec228039c267f3d2b62019ba72d127b8",
+    "shadow_lifecycle.parquet": "1defaea2ad502af503e5290cc560374edfa1c83014b63047ff9ff3188043ac18",
+    "virtual_membership.parquet": "6fc7e134d47c00e4a4226380f6d2ca7847965e09c361bf19587de50cb5253e45"
+  }
+}

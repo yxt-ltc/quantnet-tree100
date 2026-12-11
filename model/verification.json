@@ -1,0 +1,7 @@
+{
+  "ensembles": 100,
+  "trees_per_member": 400,
+  "synthetic_rows": 130,
+  "synthetic_raw_and_rank_scores_bit_exact": true,
+  "weights_sha256": "6c97935fe96b168358f2d3a02b718b6382fbbac44b2f5482a2fa62de51db6745"
+}

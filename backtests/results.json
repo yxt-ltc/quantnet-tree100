@@ -1,0 +1,112 @@
+[
+  {
+    "period": "2025H1",
+    "start_utc": "2025-01-01T00:00:00+00:00",
+    "end_utc": "2025-07-01T00:00:00+00:00",
+    "initial_equity_usdt": 100,
+    "ending_equity_usdt": 131.97910083437847,
+    "net_return_pct": 31.97910083437847,
+    "max_minute_drawdown_pct": -38.1440713331161,
+    "daily_annualized_sharpe": 1.0791629658389414,
+    "fee_and_slippage_model": {
+      "all_in_bps_per_side": 7.5,
+      "roundtrip_bps": 15
+    },
+    "simulated_execution_cost_usdt": 36.51429244171609,
+    "simulated_funding_cost_usdt": 36.47754811208237,
+    "ranking_missing_utc": [],
+    "artifact_sha256": {
+      "minute_nav.parquet": "049caacf4daa9c2ebf5e622906746754383cf57ffd0bb581c4610c59c290abdc",
+      "fills.parquet": "e75425a2e6a79f27a75e507ba8c76b21117d837eefd5baaac98e4cd122091d11",
+      "reviews.parquet": "2ae6d0fcd31536896e50eabcbf976e16f2483f6c5852f18f542ca231207dde4d",
+      "first10_checks.parquet": "a19edcc988fc19fb9ea054ce2f5be23931371009c56315d56bc42f6a9c34dfe9",
+      "funding_receipts.parquet": "3e104fb6410998fa179d2cd3a5a907d16b1cda558dca65b6f539e97be0e34a03",
+      "leverage_events.parquet": "999ce8af573a341fb8a79eb82e3caed8996ad6e4065594cc45f43fc3c6ccd6b3",
+      "shadow_lifecycle.parquet": "e62974df1ec66dbc78aac38ebf5f2d5637ee04247c8a4093b08b893b73af27c3",
+      "virtual_membership.parquet": "2546f803ae122a40a75932824e4a0a521f3a5f2ced291a0205bc50a8df450a48"
+    }
+  },
+  {
+    "period": "2025H2",
+    "start_utc": "2025-07-01T00:00:00+00:00",
+    "end_utc": "2026-01-01T00:00:00+00:00",
+    "initial_equity_usdt": 100,
+    "ending_equity_usdt": 222.89601978064454,
+    "net_return_pct": 122.89601978064452,
+    "max_minute_drawdown_pct": -49.44764625888806,
+    "daily_annualized_sharpe": 2.1022718585561497,
+    "fee_and_slippage_model": {
+      "all_in_bps_per_side": 7.5,
+      "roundtrip_bps": 15
+    },
+    "simulated_execution_cost_usdt": 49.204184040663726,
+    "simulated_funding_cost_usdt": 36.50758644222141,
+    "ranking_missing_utc": [],
+    "artifact_sha256": {
+      "minute_nav.parquet": "9c43a97245d0b20c1b058fc0793fab0ae99cd5c5fe324b9915aa52902f8ea26c",
+      "fills.parquet": "08b71dabf52525720ad7f6c096b8ed0dd389c0332c1ba66f6e2cc297537d1134",
+      "reviews.parquet": "5f82611b33548514961de1e50610c53a5444fd599a7411ebaa598338b386c544",
+      "first10_checks.parquet": "53b8f27692a5b91ee30702e0c8572309fe56a157a8515bc78f085af69b92553e",
+      "funding_receipts.parquet": "126461a38e64354cd39fd531e343346b55775e221770240426e8def0eb93b7e5",
+      "leverage_events.parquet": "a039b4e0994d3740397ddde3f5550b1bec228039c267f3d2b62019ba72d127b8",
+      "shadow_lifecycle.parquet": "1defaea2ad502af503e5290cc560374edfa1c83014b63047ff9ff3188043ac18",
+      "virtual_membership.parquet": "6fc7e134d47c00e4a4226380f6d2ca7847965e09c361bf19587de50cb5253e45"
+    }
+  },
+  {
+    "period": "2026H1",
+    "start_utc": "2026-01-01T00:00:00+00:00",
+    "end_utc": "2026-07-01T00:00:00+00:00",
+    "initial_equity_usdt": 100,
+    "ending_equity_usdt": 593.697137295574,
+    "net_return_pct": 493.697137295574,
+    "max_minute_drawdown_pct": -29.578037467020025,
+    "daily_annualized_sharpe": 4.321350316810886,
+    "fee_and_slippage_model": {
+      "all_in_bps_per_side": 7.5,
+      "roundtrip_bps": 15
+    },
+    "simulated_execution_cost_usdt": 111.44445659856332,
+    "simulated_funding_cost_usdt": 95.0669408153854,
+    "ranking_missing_utc": [],
+    "artifact_sha256": {
+      "minute_nav.parquet": "5a943a0c580e35eda82ffc673b3ce4ce4500cbac89844128b5dc327b215d56cc",
+      "fills.parquet": "5c74b4c98161e94d202c44b0befd6d3be421fea16bb95611a861081160022c24",
+      "reviews.parquet": "5e77dc04b5f68481cd021c020a89284c224b386405e1d9774960e78dae053b7a",
+      "first10_checks.parquet": "73a803f11c80832677d3908d4e73638467f9eb5760b341ff005476b78ae502b4",
+      "funding_receipts.parquet": "f10aeed44ab0f1825530e7b87fe8a723d7c94fb9766f293c87d627fd093c2c81",
+      "leverage_events.parquet": "999ce8af573a341fb8a79eb82e3caed8996ad6e4065594cc45f43fc3c6ccd6b3",
+      "shadow_lifecycle.parquet": "56d949bac907c82a9a7412a331e647a77e3316fd3d1c082e2069ac6aa472f837",
+      "virtual_membership.parquet": "d8532570e8bf9fc13394eff2482e29e07e8fc809d00f764d254bf77537409496"
+    }
+  },
+  {
+    "period": "2026H2-partial",
+    "start_utc": "2026-07-01T00:00:00+00:00",
+    "end_utc": "2026-12-04T00:00:00+00:00",
+    "initial_equity_usdt": 100,
+    "ending_equity_usdt": 228.2163991485624,
+    "net_return_pct": 128.2163991485624,
+    "max_minute_drawdown_pct": -28.83084650204727,
+    "daily_annualized_sharpe": 2.598741364898239,
+    "fee_and_slippage_model": {
+      "all_in_bps_per_side": 7.5,
+      "roundtrip_bps": 15
+    },
+    "simulated_execution_cost_usdt": 40.54474996516465,
+    "simulated_funding_cost_usdt": 58.45880618837683,
+    "ranking_missing_utc": [
+      "2026-08-12T12:00:00+00:00"
+    ],
+    "artifact_sha256": {
+      "minute_nav.parquet": "6736676a57d3816050531d30e9a293f246697393a2ab17a9d4c5da81b4c9ff3f",
+      "fills.parquet": "22c3b83f1601887541c1447b2b9bdbcc0013dcffe6e82c865dd6bb36ec986f5a",
+      "reviews.parquet": "e1b071b066a95d2eabaa53229ea7f65e36daf1dda5a946957d53a567b49c3239",
+      "first10_checks.parquet": "41767d86b7152a0d3560860e841056b2eaa0f9ff908cc974d1aa749bf70af0d5",
+      "funding_receipts.parquet": "5d665e38c4fe99fe46fb15f71a9086d8f7570014bcd6e0d3ede521901f2b8407",
+      "leverage_events.parquet": "999ce8af573a341fb8a79eb82e3caed8996ad6e4065594cc45f43fc3c6ccd6b3",
+      "shadow_lifecycle.parquet": "bd15b5ab32eb9d77b23acb07cb97879663f7718d8b646120a18ea9cd71e88db2",
+      "virtual_membership.parquet": "183630dd6f3bb2a05a68aaaf42455669acbcb8b8d0aff23dbd18379de7b0cdaa"
+    }
+  }
+]

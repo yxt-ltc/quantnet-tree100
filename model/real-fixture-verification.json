@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rows": 126,
+  "individual_scores": 12600,
+  "individual_scores_bit_exact": true,
+  "softmax_scores_bit_exact": true,
+  "original_fixture_not_published": true
+}
